@@ -439,3 +439,4 @@ function encodePng(rgba: Uint8Array): Buffer {
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.png", encodePng(downsample()));
 console.log("wrote /output/entry.png");
+// Revision note: the grin, not the jar, is the punchline.
